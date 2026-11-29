@@ -31,6 +31,7 @@ src/
 
 ```bash
 npm install
+npm test
 npm run dev
 npm start
 ```
